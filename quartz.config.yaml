@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: "saqlainkoser.github.io/javascript-notes"
+  baseUrl: saqlainkoser.github.io/javascript-notes
   ignorePatterns:
     - private
     - templates
@@ -38,7 +38,7 @@ configuration:
         dark: "#ebebec"
         secondary: "#7b97aa"
         tertiary: "#84a59d"
-        highlight: "rgba(242, 215, 65, 0.15)"
+        highlight: rgba(242, 215, 65, 0.15)
         textHighlight: "#84a59d55"
 plugins:
   - source: github:quartz-community/created-modified-date
